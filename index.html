@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Música + Vídeo com IA</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Música + Clipe com IA</h1>
+        <p>Digite a letra e escolha o estilo. Em menos de 2 minutos você tem o vídeo pronto!</p>
+
+        <textarea id="lyrics" placeholder="Cole aqui a letra da música...&#10;Exemplo:&#10;Eu sou o rei do iPhone&#10;Tô voando no céu azul..."></textarea>
+
+        <select id="style">
+            <option value="pop">Pop</option>
+            <option value="rock">Rock</option>
+            <option value="hip hop">Hip Hop / Trap</option>
+            <option value="sertanejo">Sertanejo</option>
+            <option value="funk brasileiro">Funk Brasileiro</option>
+            <option value="reggaeton">Reggaeton</option>
+            <option value="eletrônica">Eletrônica / EDM</option>
+            <option value="forró">Forró</option>
+            <option value="gospel">Gospel</option>
+        </select>
+
+        <button id="generateBtn">Gerar Música + Vídeo</button>
+
+        <div id="loading" class="hidden">Gerando sua música, aguarde 60-90 segundos...</div>
+
+        <div id="result" class="hidden">
+            <h2>Pronto!</h2>
+            <video controls style="width:100%; max-width:600px; border-radius:12px;"></video>
+            <div class="links">
+                <a id="downloadVideo" download>Baixar Vídeo (MP4)</a>
+                <a id="downloadAudio" download>Baixar Só o Áudio (MP3)</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
